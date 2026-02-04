@@ -1,16 +1,16 @@
-import { syllabus } from "/src/data/syllabus";
-function ModuleCard(week, topic, lessons){
-return(
-<div className="module">
-    <ul>
-        <li>Week name:{week}</li>
-        <li>Topic title:{topic}</li>
-        <li>Number of lessons:{lessons}</li>
-    </ul>
-</div>
-);
+import Lesson from "./Lesson";
+
+function ModuleCard({ week, topic, lessons }) {
+  return (
+    <div className="module">
+      <h3>{week}: {topic}</h3>
+      <p>Number of lessons: {lessons.length}</p>
+
+      {lessons.map((lessonTitle, index) => (
+        <Lesson key={index} title={lessonTitle} />
+      ))}
+    </div>
+  );
 }
 
 export default ModuleCard;
-
-// /Users/joseph/Moringa/reacttailwind/reactcss/src/data/syllabus.js

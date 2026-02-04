@@ -1,8 +1,24 @@
-.navbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 16px 32px;
-  background-color: #0f172a; /* dark navy */
-  color: #ffffff;
+
+body{
+background-color: rgb(222, 224, 245);
+font-family: 'Courier New', Courier, monospace;
+text-align: center;
+margin: 10%;
+border-radius: 3%;
 }
+
+.module{
+  background-color: rgb(234, 240, 240);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 5%;
+  border-radius: 7%;
+}
+
+.module:hover{
+  background-color: blanchedalmond;
+}
+
+.Header{
+  text-align: center; 
+}
+

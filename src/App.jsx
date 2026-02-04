@@ -1,24 +1,23 @@
-
 import Header from './components/Header';
 import ModuleCard from './components/ModuleCard';
-import Lesson from './components/Lesson';
 import { syllabus } from './data/syllabus';
+import "./App.css";
 
 function App() {
-  return(
+  return (
     <>
-    <Header />
-  
-  {syllabus.map((item,index) => (
-          <ModuleCard 
-          key={0}
+      <Header />
+      
+      {syllabus.map((item) => (
+        <ModuleCard 
+          key={item.id} 
           week={item.week}
           topic={item.topic}
-          lessons={item.lessons}/>))}
-
+          lessons={item.lessons}
+        />
+      ))}
     </>
-  )
+  );
 }
 
-
-export default App
+export default App;
